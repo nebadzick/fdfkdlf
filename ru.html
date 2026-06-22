@@ -1,0 +1,129 @@
+﻿<html lang="ru" class="scrollbar-thin" dir="ltr"><head>
+    <meta charset="utf-8">
+    <title>Апгрейд предметов КС2: лучший Upgrader CS</title>
+    <meta name="description" content="Улучшай предметы CS2 на Upgrader.pro — быстрый апгрейд инвентаря, прозрачные условия, моментальный вывод. Начни прямо сейчас.">
+    <base href="/">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, interactive-widget=resizes-content">
+
+    <!-- Предотвращение кеширования HTML -->
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+
+    <link rel="icon" type="image/x-icon" sizes="32x32" href="favicon.ico">
+
+    <!-- Canonical и языковые версии -->
+    <link rel="canonical" href="https://upgrader.pro/ru">
+    <link rel="alternate" href="https://upgrader.pro/ru" hreflang="ru">
+    <link rel="alternate" href="https://upgrader.pro/en" hreflang="en">
+    <link rel="alternate" href="https://upgrader.pro/ka" hreflang="ka">
+    <link rel="alternate" href="https://upgrader.pro/kk" hreflang="kk">
+    <link rel="alternate" href="https://upgrader.pro/uz" hreflang="uz">
+    <link rel="alternate" href="https://upgrader.pro/ro" hreflang="ro">
+    <link rel="alternate" href="https://upgrader.pro/hu" hreflang="hu">
+    <link rel="alternate" href="https://upgrader.pro/tr" hreflang="tr">
+    <link rel="alternate" href="https://upgrader.pro/pl" hreflang="pl">
+    <link rel="alternate" href="https://upgrader.pro/pt" hreflang="pt">
+    <link rel="alternate" href="https://upgrader.pro/mn" hreflang="mn">
+    <link rel="alternate" href="https://upgrader.pro/ru" hreflang="x-default">
+
+    <!--
+      Frontend assets live on https://s3.<current-host>/cdn/fa/* now, but the
+      static HTML can't import the TS pickProdDomain. Inline-build the preload
+      link runtime — duplicates the whitelist from src/environments/constants.ts,
+      keep both in sync when adding a new prod domain.
+    -->
+    <script>
+      (function () {
+        var host = location.hostname.toLowerCase();
+        var prodDomains = ["upgrader.pro", "upgrader.vip", "upgrader.uz"];
+        var localHosts = ["localhost", "127.0.0.1", "0.0.0.0"];
+        var picked = null;
+        for (var i = 0; i < prodDomains.length; i++) {
+          if (host === prodDomains[i] || host.endsWith("." + prodDomains[i])) {
+            picked = prodDomains[i];
+            break;
+          }
+        }
+        // On CDN files live under /cdn/fa/ on the S3 mirror; locally they're
+        // served from origin where the path is still /assets/.
+        var href;
+        if (picked) {
+          href = "https://s3." + picked + "cdn/fa/images/game/upgrade-circle-bg.svg";
+        } else if (localHosts.indexOf(host) !== -1) {
+          href = "assets/images/game/upgrade-circle-bg.svg";
+        } else {
+          href = "cdn/fa/images/game/upgrade-circle-bg.svg";
+        }
+        var link = document.createElement("link");
+        link.rel = "preload";
+        link.as = "image";
+        link.fetchPriority = "high";
+        link.type = "image/svg+xml";
+        link.href = href;
+        document.head.appendChild(link);
+      })();
+    </script>
+
+    <!-- Google Tag Manager -->
+    <script>
+      (function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+        var f = d.getElementsByTagName(s)[0],
+          j = d.createElement(s),
+          dl = l != "dataLayer" ? "&l=" + l : "";
+        j.async = true;
+        j.src = "gtm.js?id=" + i + dl;
+        f.parentNode.insertBefore(j, f);
+      })(window, document, "script", "dataLayer", "GTM-K696X2MH");
+    </script>
+    <!-- End Google Tag Manager -->
+
+    <!-- Yandex.Metrika counter -->
+    <script type="text/javascript">
+      (function (m, e, t, r, i, k, a) {
+        m[i] =
+          m[i] ||
+          function () {
+            (m[i].a = m[i].a || []).push(arguments);
+          };
+        m[i].l = 1 * new Date();
+        for (var j = 0; j < document.scripts.length; j++) {
+          if (document.scripts[j].src === r) {
+            return;
+          }
+        }
+        ((k = e.createElement(t)),
+          (a = e.getElementsByTagName(t)[0]),
+          (k.async = 1),
+          (k.src = r),
+          a.parentNode.insertBefore(k, a));
+      })(window, document, "script", "metrika/tag.js?id=105203095", "ym");
+
+      ym(105203095, "init", {
+        ssr: true,
+        webvisor: true,
+        clickmap: true,
+        ecommerce: "dataLayer",
+        accurateTrackBounce: true,
+        trackLinks: true,
+      });
+    </script>
+  <link rel="stylesheet" href="styles-J5FMIZ4K.css"></head>
+  <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+      <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K696X2MH" height="0" width="0" style="display: none; visibility: hidden"></iframe>
+    </noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <!-- Yandex.Metrika counter (noscript)-->
+    <noscript>
+      <div><img src="https://mc.yandex.ru/watch/105203095" style="position: absolute; left: -9999px" alt=""></div>
+    </noscript>
+    <!-- /Yandex.Metrika counter (noscript)-->
+
+    <up-app-root></up-app-root>
+  <link rel="modulepreload" href="chunk-DT6GYWYI.js"><link rel="modulepreload" href="chunk-7JEVC3PG.js"><link rel="modulepreload" href="chunk-YZSIJYQE.js"><link rel="modulepreload" href="chunk-GK5GWLVJ.js"><link rel="modulepreload" href="chunk-F6ID75N6.js"><link rel="modulepreload" href="chunk-XSRIEBJH.js"><link rel="modulepreload" href="chunk-6NETHXSA.js"><link rel="modulepreload" href="chunk-44VGNKL4.js"><link rel="modulepreload" href="chunk-IDTW3ZHA.js"><link rel="modulepreload" href="chunk-IXKNKTUC.js"><script src="polyfills-HZTA6SHH.js" type="module"></script><script src="main-2547I2KT.js" type="module"></script>
+
+<div style="display:none!important;color:#FFFFFF!important;background-color:#FFFFFF!important;opacity:0!important;font-family:Arial,Tahoma,Geneva,Helvetica,sans-serif!important;font-size:1px!important;"><p style="display:none!important;color:#FFFFFF!important;background-color:#FFFFFF!important;opacity:0!important;font-family:Arial,Tahoma,Geneva,Helvetica,sans-serif!important;font-size:1px!important;">SiteCopy - <a style="display:none!important;color:#FFFFFF!important;background-color:#FFFFFF!important;opacity:0!important;font-family:Arial,Tahoma,Geneva,Helvetica,sans-serif!important;font-size:1px!important;" href="https://sitecopy.ru/" title="Онлайн-сервис, где можно скопировать любой сайт и лендинг по ссылке и бесплатно">онлайн-сервис, где можно скопировать любой сайт и лендинг по ссылке и бесплатно</a>. Копирование и создание точной копии Landing page делается целиком и полностью. Можно копировать чужой сайт или интернет-магазин конкурента и переделать под себя. Создать клон и дубликат можно на Тильде, Фигма, ВордПресс или Битрикс.</p><div style="display:none!important;color:#FFFFFF!important;background-color:#FFFFFF!important;opacity:0!important;font-family:Arial,Tahoma,Geneva,Helvetica,sans-serif!important;font-size:1px!important;"></div></div></body></html>
